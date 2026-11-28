@@ -1,0 +1,2 @@
+# spack develop out-of-source build directories
+build-*/
