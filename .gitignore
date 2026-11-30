@@ -1,2 +1,2 @@
-# spack develop out-of-source build directories
-build-*/
+# spack develop build directories (symlinks into the spack stage area)
+build-*
